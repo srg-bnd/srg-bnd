@@ -1,8 +1,8 @@
 ### About Me
 
-💻 Software engineer with love architecture
+💻 Software engineer with focused on architecture
 
-🎓 Bachelor's degree in  omputer science with focus on business processes
+🎓 Bachelor's degree in computer science with focused on business processes
 
 👾 Studying game design & computer graphics at [MIPT](https://en.wikipedia.org/wiki/Moscow_Institute_of_Physics_and_Technology)
 
