@@ -2,7 +2,7 @@
 
 💻 Software engineer with love architecture
 
-🎓 Bachelor's degree in Computer Science
+🎓 Bachelor's degree in  omputer science with focus on business processes
 
 👾 Studying game design & computer graphics at [MIPT](https://en.wikipedia.org/wiki/Moscow_Institute_of_Physics_and_Technology)
 
