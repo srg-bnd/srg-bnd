@@ -1,8 +1,8 @@
 ### About Me
 
-💻 Software engineer with love architecture from [Karaganda](https://en.wikipedia.org/wiki/Karaganda)
+💻 Software engineer with love architecture
 
-🎓 Bachelor's degree in Computer Science at [Tomsk](https://en.wikipedia.org/wiki/Tomsk)
+🎓 Bachelor's degree in Computer Science
 
 👾 Studying game design & computer graphics at [MIPT](https://en.wikipedia.org/wiki/Moscow_Institute_of_Physics_and_Technology)
 
